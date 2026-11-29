@@ -258,6 +258,9 @@ Research prototype. The schema, vocabulary and mode inference are settled and
 covered by tests; the backend roster is deliberately thin. Interfaces may still
 change.
 
+On 17 November 2026 HIDL, run through a Gemini backend kept outside this repository, was trialled as a photo shortlist: it found 7 of 41 known keeps in its top 10%, against 6 for a code-only baseline (the sharpest frame of each burst).
+The difference was within chance (bootstrap 95% interval −4 to +6), so the visual-LLM route did not beat the code-only baseline.
+
 ## Related
 
 - [dermot-cochran-photography](https://github.com/dermot-r-cochran/dermot-cochran-photography) is the author's own photo set; HIDL reads no frame from it and it carries no annotation from HIDL.
