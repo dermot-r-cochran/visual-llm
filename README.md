@@ -255,8 +255,8 @@ Requires Python 3.11+.
 ## Status
 
 Research prototype. The schema, vocabulary and mode inference are settled and
-covered by tests; the backend roster is deliberately thin. Interfaces may still
-change.
+covered by tests; the backend roster is deliberately thin. Development has been
+frozen since 29 December 2026: only fixes for real defects are planned.
 
 On 17 November 2026 HIDL, run through a Gemini backend kept outside this repository, was trialled as a photo shortlist: it found 7 of 41 known keeps in its top 10%, against 6 for a code-only baseline (the sharpest frame of each burst).
 The difference was within chance (bootstrap 95% interval −4 to +6), so the visual-LLM route did not beat the code-only baseline.

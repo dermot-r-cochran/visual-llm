@@ -6,6 +6,13 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 **HIDL — Hierarchical Image Description Language**: a schema, a controlled vocabulary, and a thin annotator that drives a vision backend and parses the result into typed objects. It turns images into compact, consistent, hierarchical JSON so very large photo sets (10k–100k) can be scanned, clustered and sampled without opening every frame. It is not a vision model, a labelling GUI, an image store, or a clustering library — it produces the representation those things consume. The core library has **zero runtime dependencies**; `openai` is an optional extra for the reference backend. Research prototype: interfaces may still change.
 
+## Status: frozen, real defects only
+
+Frozen on 29 December 2026 (Dermot, verbatim: *"freeze visual-llm"*). Only a
+fix for a real defect lands here, or work Dermot asks for. No new feature,
+no polish, and no next-improvement read. The repository stays public and is
+not archived. Its trial of 17 November 2026 is in `README.md`, *Status*.
+
 ## Commands
 
 ```bash
